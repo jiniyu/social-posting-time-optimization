@@ -11,6 +11,7 @@
 │   ├── METHODOLOGY.md
 │   └── EXPERIMENT_REPORT.md  # 示例实验报告
 ├── results/                 # 预生成的小结果表示例
+├── data/sample/            # 随仓库附带的练习数据与在线预览
 └── requirements.txt
 ```
 
@@ -18,7 +19,24 @@
 
 **无需外部数据即可运行**：未提供 `--data` 时脚本会生成 400 行演示数据（固定 seed=42）。接入真实数据时用 `--data` 指定 CSV / XLSX。
 
-> **本仓库不附带任何原始数据、密钥或个人身份信息。** 数据来源、字段口径、获取方式与处理说明见 [`docs/DATA.md`](docs/DATA.md)。
+> **随仓库附带的练习数据已脱敏、合成或来自公开数据集，不含任何个人身份信息、密钥或隐私内容。** 数据来源、字段含义、文件格式与注意事项见 [`docs/DATA.md`](docs/DATA.md)，下载入口见下方「练习数据」。
+
+## 练习数据 · 查看 / 下载
+
+本仓库附带可直接用于练习的数据。在 GitHub 上点开 CSV 可**在线查看表格**，进入文件详情页后用 `Raw` 或 `Download` **下载**；也可以 `git clone` 整个仓库一次性取回。
+
+| 文件 | 格式 | 规模 | 大小 | 性质 |
+|---|---|---|---|---|
+| [`data/sample/cleaned_demo.csv`](data/sample/cleaned_demo.csv) | CSV | 400 行 × 12 列 | 60 KB | 脚本内置合成演示数据 |
+| [`data/sample/posts_demo.csv`](data/sample/posts_demo.csv) | CSV | 400 行 × 6 列 | 33 KB | 脚本内置合成演示数据 |
+
+清单与合规说明见 [`data/sample/README.md`](data/sample/README.md)，完整字段字典见 [`docs/DATA.md`](docs/DATA.md)。
+
+### 放到脚本能读的位置
+
+```bash
+python src/experiment_ch7.py --data data/sample/posts_demo.csv --out results
+```
 
 ## 运行 / 使用
 
