@@ -32,6 +32,8 @@
 
 清单与合规说明见 [`data/sample/README.md`](data/sample/README.md)，完整字段字典见 [`docs/DATA.md`](docs/DATA.md)。
 
+[查看全部 6 个项目的数据总览 →](DATA_CATALOG.md)
+
 ### 放到脚本能读的位置
 
 ```bash
